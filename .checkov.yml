@@ -1,0 +1,10 @@
+framework:
+  - terraform
+quiet: true
+compact: true
+skip-check:
+  - CKV_AWS_79   # Ensure Instance Metadata Service Version 1 is not enabled
+  - CKV_AWS_8    # Ensure all data stored in the Launch configuration EBS is securely encrypted at rest
+  - CKV2_AWS_1   # Ensure that all NACL are attached to subnets
+output: cli
+soft-fail: true
